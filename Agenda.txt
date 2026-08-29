@@ -3,3 +3,4 @@ Lucas = 987654321
 Pepe = 123
 Wilson = 123456789
 Huarachi = 987654321
+Nanobot = 23345
